@@ -1,0 +1,7 @@
+name: "work-backwards-v2"
+title: "Work Backwards from the Desired End Result — V2"
+description: "Assume the goal is already fulfilled, then work backwards to the store, supply chain, and failure fixes that must exist for it to be true. Simplified, shareable version."
+version: "2.0"
+status: "shareable"
+category: "Work and knowledge"
+include_in_prompt: true
